@@ -108,13 +108,16 @@ def validate(nodes, zmk):
         if "bindings" not in properties or path in layers:
             continue
         compatible = text(properties.get("compatible", b""))
-        if compatible == "zmk,behavior-hold-tap":
+        if compatible in {"zmk,behavior-hold-tap", "zmk,behavior-sticky-key"}:
+            # These behaviors forward their own parameters to unbound targets.
             handles = cells(properties["bindings"])
             phandles = {cells(p["phandle"])[0]: p for p in nodes.values() if "phandle" in p}
-            if len(handles) != 2 or any(h not in phandles for h in handles):
-                raise ValueError(f"{path}: invalid hold/tap behavior references")
-            if any(cells(phandles[h]["#binding-cells"])[0] > 1 for h in handles):
-                raise ValueError(f"{path}: hold/tap target accepts more than one parameter")
+            expected = 2 if compatible == "zmk,behavior-hold-tap" else 1
+            if len(handles) != expected or any(h not in phandles for h in handles):
+                raise ValueError(f"{path}: invalid parameterized behavior references")
+            if any("#binding-cells" not in phandles[h] or
+                   cells(phandles[h]["#binding-cells"])[0] > 1 for h in handles):
+                raise ValueError(f"{path}: behavior target must accept at most one parameter")
         else:
             decode_bindings(nodes, properties["bindings"])
         if path.startswith("/combos/"):

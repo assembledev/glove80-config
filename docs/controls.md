@@ -8,7 +8,7 @@ are defined in `config/glove80.keymap` in MoErgo's physical key order.
 | Layer | Access and purpose |
 |---|---|
 | Base | QWERTY typing and function keys |
-| Lower | Hold Lower; navigation, keypad, media and display brightness |
+| Lower | Tap either Lower key for the next key, or hold for navigation, keypad, media and brightness |
 | Magic | Hold Magic; Bluetooth, RGB and firmware controls |
 | Gaming | Press Base B + Right Arrow together; dedicated gaming bindings |
 
@@ -20,8 +20,28 @@ Holding it enters Magic using MoErgo's usual 200 ms tap-preferred behavior.
 
 ## Right thumb keys
 
-On Base and Lower, the physical right Alt position sends **Backspace**, and the
-physical Backspace position sends **Right Alt**. Gaming is unchanged.
+On Base and Lower, the physical right Alt position sends **Backspace**. The
+physical Backspace position, previously mapped to Right Alt, is now a second
+**Lower** key. Gaming is unchanged.
+
+## Lower shortcuts
+
+Both the original Lower key and the former Right Alt key use ZMK
+[sticky layers](https://zmk.dev/docs/keymaps/behaviors/sticky-layer) with their
+default settings. Tap and release either key, then press the desired key within
+one second. Holding either key keeps Lower active for multiple keypresses until
+you release it. If no other key is pressed during the hold, releasing it arms
+the next key for one second.
+
+| Keys on Lower | Action, in key order |
+|---|---|
+| F6 / F7 | Brightness down / up |
+| 7 / 8 / 9 | Mute / volume down / volume up |
+| U / I / O | Previous track / play-pause / next track |
+
+The previous brightness, volume and media shortcut locations are cleared. These
+shortcuts replace the previous keypad assignments on Lower at 7/8/9 and U/I/O;
+Base still types the normal numbers and letters.
 
 ## Tap and hold
 

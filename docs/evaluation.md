@@ -7,7 +7,7 @@ using the pinned official ZMK headers, compile its device tree, and check:
 
 - Every layer has 80 bindings in the official board's physical position order.
 - Referenced behaviors exist and have the required number of arguments.
-- Hold/tap targets, layer references and combo positions are valid.
+- Hold/tap and sticky-behavior targets, layer references and combo positions are valid.
 - The command scripts and `just` recipes have valid syntax.
 - Autodropper tests cover UF2 validation, target identification, recovery copies,
   interrupted transfers and bootloader-disappearance confirmation using fake
