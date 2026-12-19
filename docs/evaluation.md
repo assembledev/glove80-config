@@ -23,9 +23,10 @@ After installing a build, verify:
 
 | Area | Procedure |
 |---|---|
-| Keys | Exercise every physical key on all four layers, including thumb keys |
+| Keys | Exercise every physical key on all five layers, including thumb keys |
 | Holds | Tap F1–F5; hold each and keep holding; check one workspace switch and no held Super |
 | Gaming | Enter with Base B + Right Arrow and leave with Gaming F + C |
+| Gaming Media | Tap or hold the Gaming `=` + Grave combo and check all eight media and brightness actions |
 | USB | Select USB output and exercise overlapping presses/releases on both halves |
 | Bluetooth | Repeat typing on each intended host; look for missing releases and unintended repeat |
 | Wake | Test the first key after idle, host suspend and keyboard power cycles, from each half |
