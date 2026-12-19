@@ -11,7 +11,7 @@ are defined in `config/glove80.keymap` in MoErgo's physical key order.
 | Lower | Tap either Lower key for the next key, or hold for navigation, keypad, media and brightness |
 | Magic | Hold Magic; Bluetooth, RGB and firmware controls |
 | Gaming | Press Base B + Right Arrow together; dedicated gaming bindings |
-| Gaming Media | In Gaming, press physical Right Bracket + Page Down together for media and brightness |
+| Gaming Media | In Gaming, tap or hold the right Lower thumb key for media and brightness |
 
 The Gaming toggle has a 50 ms combo window. The same physical keys are F + C on
 Gaming and toggle back to Base. Return to Base before using Magic.
@@ -23,7 +23,7 @@ Holding it enters Magic using MoErgo's usual 200 ms tap-preferred behavior.
 
 On Base and Lower, the physical right Alt position sends **Backspace**. The
 physical Backspace position, previously mapped to Right Alt, is now a second
-**Lower** key. Gaming is unchanged.
+**Lower** key. In Gaming, this same thumb key activates Gaming Media.
 
 ## Lower shortcuts
 
@@ -46,18 +46,9 @@ Base still types the normal numbers and letters.
 
 ## Gaming media shortcuts
 
-In Gaming, press physical Right Bracket + Page Down together (Gaming `=` and
-Grave) within 50 ms to activate Gaming Media. Tap the combo for the next key
-within one second, or hold it while using the shortcuts. The same physical
-positions as on Lower control media and brightness throughout Gaming. The
-individual combo keys retain their normal Gaming assignments and may wait up
-to 50 ms for combo recognition.
-
-| Keys on Gaming | Action, in key order |
-|---|---|
-| F1 / F2 | Brightness down / up |
-| F7 / F8 / F9 | Mute / volume down / volume up |
-| U / I / O | Previous track / play-pause / next track |
+The right Lower thumb key activates Gaming Media using the same sticky layer
+behavior as on Base. Tap or hold it and use the physical F6/F7, 7/8/9 and U/I/O
+positions for the same brightness, volume and playback controls as on Lower.
 
 ## Tap and hold
 

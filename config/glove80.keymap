@@ -93,12 +93,6 @@
             layers = <3>;
             bindings = <&tog GAMING>;
         };
-        gaming_media {
-            timeout-ms = <50>;
-            key-positions = <78 79>;
-            layers = <GAMING>;
-            bindings = <&sl GAMING_MEDIA>;
-        };
     };
 
     keymap {
@@ -144,7 +138,7 @@
                 &kp I  &kp N1  &kp N2  &kp N3  &kp N4  &kp N5  &kp Y  &kp U  &kp I  &kp O  &kp P  &kp F12
                 &kp T  &kp TAB  &kp Q  &kp W  &kp E  &kp R  &kp H  &kp J  &kp K  &kp L  &kp SEMI  &kp SQT
                 &kp G  &kp LSHFT  &kp A  &kp S  &kp D  &kp F  &kp LSHFT  &kp LALT  &kp V  &kp ESC  &kp UP  &kp RET  &kp N  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp BSLH
-                &kp B  &kp LCTRL  &kp Z  &kp X  &kp C  &kp SPACE  &kp LCTRL  &kp RET  &kp LEFT  &kp DOWN  &kp RIGHT  &kp MINUS  &kp LBKT  &kp RBKT  &kp EQUAL  &kp GRAVE
+                &kp B  &kp LCTRL  &kp Z  &kp X  &kp C  &kp SPACE  &kp LCTRL  &kp RET  &kp LEFT  &sl GAMING_MEDIA  &kp RIGHT  &kp MINUS  &kp LBKT  &kp RBKT  &kp EQUAL  &kp GRAVE
             >;
         };
         gaming_media_layer {
